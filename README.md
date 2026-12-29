@@ -81,7 +81,3 @@ truth-debate-agent/
 *  LangGraph or RAGE agent integration
 
 Built with ❤️ by @seyed-hassani
-
----
-
-*Let me know when you're ready for the next step (e.g. Streamlit UI or auto-evaluation system).*
